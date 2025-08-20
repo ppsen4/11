@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  form {
+    background: rgba(169, 244, 119, 0.788);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.14);
+  }
+  
+  label, input, button {
+    border: none;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 10px;
+  }
+  
